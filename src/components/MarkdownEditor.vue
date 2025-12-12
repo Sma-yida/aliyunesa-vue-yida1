@@ -67,7 +67,7 @@ const previewHtml = computed(() => {
   html = html.replace(/^---$/gim, '<hr>')
   
   // 表格（简单实现）
-  html = html.replace(/\|(.+)\|/g, (match, content) => {
+  html = html.replace(/\|(.+)\|/g, (_match, content) => {
     const cells = content.split('|').map((cell: string) => cell.trim())
     if (cells[0].includes('---')) return '<tr></tr>'
     return '<tr>' + cells.map((cell: string) => `<td>${cell}</td>`).join('') + '</tr>'

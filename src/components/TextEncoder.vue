@@ -57,7 +57,7 @@ const decode = () => {
         inputText.value = decodeURIComponent(outputText.value)
         break
       case 'unicode':
-        inputText.value = outputText.value.replace(/\\u([0-9a-fA-F]{4})/g, (match, hex) => {
+        inputText.value = outputText.value.replace(/\\u([0-9a-fA-F]{4})/g, (_match, hex) => {
           return String.fromCharCode(parseInt(hex, 16))
         })
         break
