@@ -1,7 +1,8 @@
 {
-  "name": "vite-vue-typescript-starter",
+  "name": "esa-edge-toolbox",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "description": "边缘智能工具集 - 基于阿里云ESA边缘计算平台的实用工具集合",
   "type": "module",
   "scripts": {
     "dev": "vite",
